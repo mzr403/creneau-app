@@ -150,7 +150,7 @@ THIS SOFTWARE.
 ## Données
 
 - Prévisions : Open-Meteo (https://open-meteo.com), licence CC BY 4.0.
-- Cartes : © les contributeurs d’OpenStreetMap (licence ODbL), balisage © OpenSeaMap.
+- Cartes, lieux, pistes et décollages : © les contributeurs d’OpenStreetMap (licence ODbL), balisage © OpenSeaMap.
 - Trait de côte hors ligne : Natural Earth (domaine public), via world-atlas.
 - Relief autour des spots : Terrain Tiles (https://registry.opendata.aws/terrain-tiles), produit par Mapzen, hébergé par AWS. Mentions demandées par les fournisseurs des données :
   - ArcticDEM terrain data DEM(s) were created from DigitalGlobe, Inc., imagery and funded under National Science Foundation awards 1043681, 1559691, and 1542736

@@ -1,6 +1,6 @@
 // Service worker de Créneau — généré par scripts/build-sw.mjs, ne pas modifier à la main.
-const CACHE = 'creneau-7e5d296cac6d';
-const SHELL = ["./","./assets/MapView-C0g-32VR.js","./assets/MapView-Ds4Udj8m.css","./assets/index--M6RK1QO.css","./assets/index-xuOK16w2.js","./assets/land-10m-CV8lJHF1.js","./icons/apple-touch-icon.png","./icons/favicon.svg","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/icon.svg","./index.html","./manifest.webmanifest"];
+const CACHE = 'creneau-1ffa29fad34f';
+const SHELL = ["./","./assets/MapView-CIjpF78f.js","./assets/MapView-Ds4Udj8m.css","./assets/index-C70kr-DI.css","./assets/index-CR91_geg.js","./assets/land-10m-CV8lJHF1.js","./icons/apple-touch-icon.png","./icons/favicon.svg","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/icon.svg","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
