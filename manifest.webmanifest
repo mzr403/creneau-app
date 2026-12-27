@@ -8,8 +8,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#eaf2f9",
-  "theme_color": "#e2effa",
+  "background_color": "#f1f3f6",
+  "theme_color": "#f6f8fa",
   "categories": ["weather", "sports", "navigation"],
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
