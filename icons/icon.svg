@@ -1,12 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#12202e"/>
-  <g>
-    <rect x="106" y="262" width="44" height="110" rx="6" fill="#ead9a4"/>
-    <rect x="170" y="202" width="44" height="170" rx="6" fill="#c5da72"/>
-    <rect x="234" y="132" width="44" height="240" rx="6" fill="#1cbca3"/>
-    <rect x="298" y="172" width="44" height="200" rx="6" fill="#66bd86"/>
-    <rect x="362" y="242" width="44" height="130" rx="6" fill="#8fa0ae"/>
-  </g>
-  <rect x="251" y="100" width="10" height="304" rx="5" fill="#f06bb5"/>
-  <path d="M236 92h40l-20 26z" fill="#f06bb5"/>
+  <defs>
+    <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9eafa"/>
+      <stop offset="1" stop-color="#f7f9fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#ciel)"/>
+  <rect x="96" y="286" width="48" height="96" rx="24" fill="#c6ced6"/>
+  <rect x="164" y="226" width="48" height="156" rx="24" fill="#bcd8ef"/>
+  <rect x="232" y="150" width="48" height="232" rx="24" fill="#4aa2ec"/>
+  <rect x="300" y="196" width="48" height="186" rx="24" fill="#8fc6f3"/>
+  <rect x="368" y="262" width="48" height="120" rx="24" fill="#c6ced6"/>
+  <circle cx="256" cy="108" r="17" fill="#000"/>
 </svg>
