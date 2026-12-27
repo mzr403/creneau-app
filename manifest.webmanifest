@@ -1,7 +1,7 @@
 {
-  "name": "Créneau — surf · voile · planeur",
+  "name": "Créneau — surf · voile · kite · planeur · parapente",
   "short_name": "Créneau",
-  "description": "Surf, voile, planeur : trouvez votre créneau météo.",
+  "description": "Surf, voile, kite, planeur, parapente : trouvez votre créneau météo.",
   "lang": "fr",
   "dir": "ltr",
   "start_url": "./",

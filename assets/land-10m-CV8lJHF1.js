@@ -1,0 +1,1 @@
+var e=new URL(`land-10m-Bo62Myp-.json`,import.meta.url).href;export{e as default};
