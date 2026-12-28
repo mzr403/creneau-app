@@ -165,3 +165,4 @@ THIS SOFTWARE.
   - United Kingdom terrain data © Environment Agency copyright and/or database right 2015. All rights reserved
   - United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey
 - Relief de secours : Copernicus DEM GLO-90, par l’API d’altitude d’Open-Meteo.
+- Pluie radar du suivi en direct : RainViewer (https://www.rainviewer.com), fournie pour un usage personnel et éducatif.
